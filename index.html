@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redawn Studios · Social games built around characters people love</title>
+<meta name="description" content="Redawn Studios is a game studio in Hyderabad, India, making Ludo Icons and CBG: Cricket Battleground, and building games with celebrities, brands and partner studios.">
+<link rel="canonical" href="https://redawngames.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 26 26%22%3E%3Crect width=%2226%22 height=%2226%22 rx=%225%22 fill=%22%2312151c%22/%3E%3Cpath d=%22M5 16a8 8 0 0 1 16 0z%22 fill=%22%23e0432f%22/%3E%3Crect x=%224%22 y=%2218%22 width=%2218%22 height=%222%22 rx=%221%22 fill=%22%23eef0f4%22/%3E%3C/svg%3E">
+<meta name="theme-color" content="#12151c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Redawn Studios">
+<meta property="og:title" content="Redawn Studios · Social games built around characters people love">
+<meta property="og:description" content="Redawn Studios is a game studio in Hyderabad, India, making Ludo Icons and CBG: Cricket Battleground, and building games with celebrities, brands and partner studios.">
+<meta property="og:url" content="https://redawngames.com/">
+<meta property="og:image" content="https://redawngames.com/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE a studio's corporate front door: calm, confident, for partners, investors and press
+   IDEA first light on a horizon: one warm line of dawn across a dark, quiet field
+   PICTURE generated key art: dawn-lit game objects behind the hero headline; each game card leads with its key art
+   COLOUR ink #12151c ground for hero and footer, white body, one accent dawn red #e0432f, warm grey #5d6370
+   TYPE Manrope 800 display + Inter text
+   LAYOUT laptop: headline left over the horizon, figures row beneath; games as two equal plates; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1117);--ink:light-dark(#12151c,#eef0f4);--soft:light-dark(#5d6370,#a3a9b5);--line:light-dark(#e6e8ec,#262b35);--panel:light-dark(#f6f7f9,#151922);--red:#e0432f;--red-text:light-dark(#c2311f,#ff7a66);--dark:#12151c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+svg{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.6vw,68px);font-weight:800;max-width:16ch}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:800}
+h3{font-size:20px;font-weight:700;line-height:1.25}
+p{margin:0 0 14px;max-width:62ch}
+.label,.wrap .label{font-size:14px;font-weight:600;color:var(--red-text);margin:0 0 14px}
+nav{position:sticky;top:0;z-index:5;background:rgba(18,21,28,.94);color:#eef0f4;border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 28px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Manrope,sans-serif;font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none;margin-right:auto}
+nav ul{display:flex;flex-wrap:wrap;gap:2px 24px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;display:inline-block;padding:10px 0;color:#c9ced8}
+nav ul a:hover{color:#fff}
+.cta{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:8px;background:var(--red);color:#fff;font-weight:600;font-size:15px;text-decoration:none}
+.cta:hover{background:#c93826}
+.cta.ghost{background:transparent;border:1px solid rgba(255,255,255,.35)}
+.cta.ghost:hover{background:rgba(255,255,255,.08)}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.hero{background:var(--dark);color:#eef0f4;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#12151c 0%,#12151c 38%,rgba(18,21,28,.6) 55%,rgba(18,21,28,0) 78%),linear-gradient(0deg,#12151c 0%,rgba(18,21,28,0) 28%),url(img/hero.jpg) right top/auto 100% no-repeat #12151c}
+@media(max-width:860px){.hero::before{background:#12151c}.hero .top{padding-bottom:0}.hero .top::after{content:"";display:block;height:min(62vw,420px);margin:32px calc(-1 * max(5vw,20px)) 0;background:linear-gradient(180deg,#12151c 0%,rgba(18,21,28,0) 22%,rgba(18,21,28,0) 75%,#12151c 100%),url(img/hero.jpg) 68% 45%/cover no-repeat}}
+.hero>*{position:relative}
+.hero .label{color:#ff7a66}
+.hero .top{padding-top:clamp(56px,8vw,112px)}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:#b9bfca;max-width:52ch;margin-top:22px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .top{padding-bottom:clamp(56px,9vw,128px)}
+.figures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.1)}
+.figures div{padding:24px 20px 30px 0}
+.figures b{display:block;font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;color:#fff;line-height:1.1;white-space:nowrap}
+.figures span{font-size:14px;color:#9aa1ad}
+.band{padding:clamp(64px,8vw,112px) 0}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+.intro p{color:var(--soft);margin:0}
+.games{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,32px)}
+.game{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.plate{aspect-ratio:16/10;position:relative;background:var(--dark)}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.game .body{padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:12px;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--soft);white-space:nowrap}
+.pill.live{color:var(--red-text);border-color:color-mix(in srgb,var(--red) 40%,transparent)}
+.game p{color:var(--soft);margin:0}
+.points{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px}
+.points li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px;font-size:15px}
+.points li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);margin-top:9px}
+.studio{background:var(--panel);border-block:1px solid var(--line)}
+.caps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.caps div{padding:26px 22px 4px 0;border-right:1px solid var(--line);margin-right:22px}
+.caps div:last-child{border-right:0;margin-right:0}
+.caps h3{margin-bottom:8px}
+.caps p{font-size:15px;color:var(--soft)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.contact p{color:var(--soft)}
+.card{border:1px solid var(--line);border-radius:14px;padding:28px;display:grid;gap:18px;background:var(--panel);margin:0}
+.card dt{font-size:13px;color:var(--soft);margin-bottom:2px}
+.card dd{margin:0;font-weight:600}
+.card a{text-decoration-color:var(--red);text-underline-offset:4px}
+footer{background:var(--dark);color:#9aa1ad;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px;padding-top:40px;padding-bottom:40px}
+footer p{margin:0 0 6px;max-width:none}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:2px;justify-items:start}
+footer li a{display:inline-block;padding:6px 0;color:#dfe3ea;text-decoration:none}
+footer li a:hover{text-decoration:underline}
+.plate img{transition:transform .6s ease}
+.game:hover .plate img{transform:scale(1.03)}
+@media(prefers-reduced-motion:reduce){.plate img{transition:none}}
+@media(max-width:860px){.games,.intro,.contact .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}.caps{grid-template-columns:repeat(2,minmax(0,1fr))}.caps div:nth-child(2){border-right:0;margin-right:0}.figures{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.caps{grid-template-columns:minmax(0,1fr)}.caps div{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding-bottom:16px}nav ul{gap:2px 16px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Redawn Studios home">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 17a10 10 0 0 1 20 0z" fill="#e0432f"/><rect x="1" y="19" width="24" height="2.4" rx="1.2" fill="#eef0f4"/></svg>
+      Redawn Studios
+    </a>
+    <ul>
+      <li><a href="#games">Games</a></li>
+      <li><a href="#studio">Studio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap top">
+    <p class="label">Game studio · Hyderabad, India</p>
+    <h1>Social games built around characters people love</h1>
+    <p class="lead">Redawn Studios makes competitive, character-led games for mobile and PC. We pair formats millions already know with memorable icons, live seasons and play that is built to be shared with friends.</p>
+    <div class="btns">
+      <a class="cta" href="#games">Our games</a>
+      <a class="cta ghost" href="#contact">Partner with us</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="figures">
+      <div><b>2</b><span>games in development</span></div>
+      <div><b>100K+</b><span>CBG early access installs</span></div>
+      <div><b>117</b><span>countries reached</span></div>
+      <div><b>~30</b><span>designers, artists and engineers</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="games" aria-labelledby="games-h">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="label">Our games</p><h2 id="games-h">Familiar games, made social and collectible</h2></div>
+      <p>Both titles start from a format millions already play, then add what keeps players coming back: characters to collect, moments worth sharing, and seasons that give friends a reason to return.</p>
+    </div>
+    <div class="games">
+      <article class="game" aria-labelledby="ludo-h">
+        <div class="plate">
+          <img src="img/ludo.jpg" alt="Ludo Icons key art: four bobblehead icon characters on a ludo board" loading="lazy" width="1400" height="781">
+        </div>
+        <div class="body">
+          <div class="meta"><span class="pill live">In development</span><span class="pill">Android · 2027</span></div>
+          <h3 id="ludo-h">Ludo Icons</h3>
+          <p>Classic Ludo, played with famous faces. Every token is a collectible 3D icon, and every capture becomes a short animated moment that players want to share.</p>
+          <ul class="points">
+            <li>Play with friends by player ID, party lobby or private room code</li>
+            <li>Collect icons across four rarities through chests and seasons</li>
+            <li>Signature capture moments for Legendary icons</li>
+          </ul>
+        </div>
+      </article>
+      <article class="game" aria-labelledby="cbg-h">
+        <div class="plate">
+          <img src="img/cbg.jpg" alt="CBG key art: an anime-style batsman playing a fiery special shot" loading="lazy" width="1400" height="781">
+        </div>
+        <div class="body">
+          <div class="meta"><span class="pill live">Early access</span><span class="pill">Open beta 2027</span><span class="pill">Unreal Engine 5</span></div>
+          <h3 id="cbg-h">CBG: Cricket Battleground</h3>
+          <p>A fast, head-to-head cricket game with an anime edge. Cricket is the foundation; avatar transformations, special shots and short competitive matches make it a game of its own.</p>
+          <ul class="points">
+            <li>Short player-versus-player matches against real opponents</li>
+            <li>Special shots and transformations in rarity tiers</li>
+            <li>Seasons with avatars, skins and emotes</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band studio" id="studio" aria-labelledby="studio-h">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="label">The studio</p><h2 id="studio-h">From concept to live operations</h2></div>
+      <p>A team of about 30 across design, art, animation and engineering. Alongside our own titles, we develop and publish games for partners, and build games with public figures and brands who play and promote them.</p>
+    </div>
+    <div class="caps">
+      <div><h3>Original games</h3><p>Competitive, social titles built around characters, collections and seasons.</p></div>
+      <div><h3>Celebrity and brand IP</h3><p>Games created with stars and brands, with integrations designed into play.</p></div>
+      <div><h3>Development services</h3><p>Game design, art, animation and engineering for partner studios.</p></div>
+      <div><h3>Publishing</h3><p>Launch, live operations and community for the games we partner on.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div>
+      <p class="label">Contact</p>
+      <h2 id="contact-h">Let's build something players remember</h2>
+      <p style="margin-top:16px">For partnerships, brand integrations, publishing, investment or careers, write to us.</p>
+    </div>
+    <dl class="card">
+      <div><dt>Email</dt><dd><a href="mailto:hello@redawngames.com?subject=Hello%20Redawn">hello@redawngames.com</a></dd></div>
+      <div><dt>Studio</dt><dd>Kondapur, Hyderabad, Telangana, India</dd></div>
+      <div><dt>Company</dt><dd>Redawn Studios Private Limited</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p style="color:#eef0f4;font-weight:600">Redawn Studios Private Limited</p>
+      <p>CIN U58203TS2023PTC176330</p>
+      <p>Registered office: Plot No. 43, Survey No. 45/P, New Cyber Valley, Kondapur, Serilingampally, K.V. Rangareddy, Hyderabad, Telangana 500084, India</p>
+      <p>© 2026 Redawn Studios Private Limited. All rights reserved.</p>
+    </div>
+    <ul aria-label="Legal">
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="terms.html">Terms of service</a></li>
+      <li><a href="delete-account.html">Delete your account</a></li>
+      <li><a href="mailto:hello@redawngames.com">hello@redawngames.com</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
