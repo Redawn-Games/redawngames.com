@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Redawn Studios · Social games built around characters people love</title>
-<meta name="description" content="Redawn Studios is a game studio in Hyderabad, India, making Ludo Icons and CBG: Cricket Battleground, and building games with celebrities, brands and partner studios.">
+<meta name="description" content="Redawn Studios is a game studio in Hyderabad, India, making Ludo Icons and building character-led social games with celebrities, brands and partner studios.">
 <link rel="canonical" href="https://redawngames.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 26 26%22%3E%3Crect width=%2226%22 height=%2226%22 rx=%225%22 fill=%22%2312151c%22/%3E%3Cpath d=%22M5 16a8 8 0 0 1 16 0z%22 fill=%22%23e0432f%22/%3E%3Crect x=%224%22 y=%2218%22 width=%2218%22 height=%222%22 rx=%221%22 fill=%22%23eef0f4%22/%3E%3C/svg%3E">
 <meta name="theme-color" content="#12151c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Redawn Studios">
 <meta property="og:title" content="Redawn Studios · Social games built around characters people love">
-<meta property="og:description" content="Redawn Studios is a game studio in Hyderabad, India, making Ludo Icons and CBG: Cricket Battleground, and building games with celebrities, brands and partner studios.">
+<meta property="og:description" content="Redawn Studios is a game studio in Hyderabad, India, making Ludo Icons and building character-led social games with celebrities, brands and partner studios.">
 <meta property="og:url" content="https://redawngames.com/">
 <meta property="og:image" content="https://redawngames.com/img/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,7 +24,7 @@
    PICTURE generated key art: dawn-lit game objects behind the hero headline; each game card leads with its key art
    COLOUR ink #12151c ground for hero and footer, white body, one accent dawn red #e0432f, warm grey #5d6370
    TYPE Manrope 800 display + Inter text
-   LAYOUT laptop: headline left over the horizon, figures row beneath; games as two equal plates; phone: stacked */
+   LAYOUT laptop: headline left over the horizon, figures row beneath; one featured game plate, approach steps, studio disciplines, careers band; phone: stacked */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1117);--ink:light-dark(#12151c,#eef0f4);--soft:light-dark(#5d6370,#a3a9b5);--line:light-dark(#e6e8ec,#262b35);--panel:light-dark(#f6f7f9,#151922);--red:#e0432f;--red-text:light-dark(#c2311f,#ff7a66);--dark:#12151c}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -101,6 +101,29 @@ footer li a:hover{text-decoration:underline}
 @media(prefers-reduced-motion:reduce){.plate img{transition:none}}
 @media(max-width:860px){.games,.intro,.contact .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}.caps{grid-template-columns:repeat(2,minmax(0,1fr))}.caps div:nth-child(2){border-right:0;margin-right:0}.figures{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.caps{grid-template-columns:minmax(0,1fr)}.caps div{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding-bottom:16px}nav ul{gap:2px 16px}}
+.feature{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.feature .plate{aspect-ratio:auto;min-height:360px}
+.next{margin-top:clamp(20px,3vw,32px);border:1px dashed var(--line);border-radius:14px;padding:22px clamp(22px,3vw,32px);display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline}
+.next h3{font-size:17px}
+.next p{margin:0;color:var(--soft);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,24px);list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--red);padding-top:18px}
+.steps li::before{content:"0" counter(s);display:block;font-family:Manrope,sans-serif;font-weight:800;font-size:14px;color:var(--red-text);margin-bottom:10px}
+.steps h3{margin-bottom:8px}
+.steps p{font-size:15px;color:var(--soft);margin:0}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px);margin-top:clamp(36px,5vw,56px)}
+.team div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.team h3{font-size:17px;margin-bottom:6px}
+.team p{font-size:15px;color:var(--soft);margin:0}
+.careers{background:var(--dark);color:#eef0f4}
+.careers .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.careers p{color:#b9bfca}
+.careers .label{color:#ff7a66}
+.roles{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.12)}
+.roles li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-weight:600}
+.roles li span{font-weight:400;color:#9aa1ad;font-size:14px;text-align:right}
+@media(max-width:860px){.feature,.careers .wrap{grid-template-columns:minmax(0,1fr)}.feature .plate{min-height:0;aspect-ratio:16/10}.steps,.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps,.team{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -113,6 +136,7 @@ footer li a:hover{text-decoration:underline}
     <ul>
       <li><a href="#games">Games</a></li>
       <li><a href="#studio">Studio</a></li>
+      <li><a href="#careers">Careers</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -130,10 +154,10 @@ footer li a:hover{text-decoration:underline}
   </div>
   <div class="wrap">
     <div class="figures">
-      <div><b>2</b><span>games in development</span></div>
-      <div><b>100K+</b><span>CBG early access installs</span></div>
-      <div><b>117</b><span>countries reached</span></div>
+      <div><b>2023</b><span>founded in Hyderabad</span></div>
       <div><b>~30</b><span>designers, artists and engineers</span></div>
+      <div><b>In-house</b><span>art, animation and tech</span></div>
+      <div><b>Mobile + PC</b><span>built for both from day one</span></div>
     </div>
   </div>
 </header>
@@ -143,39 +167,27 @@ footer li a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="intro">
       <div><p class="label">Our games</p><h2 id="games-h">Familiar games, made social and collectible</h2></div>
-      <p>Both titles start from a format millions already play, then add what keeps players coming back: characters to collect, moments worth sharing, and seasons that give friends a reason to return.</p>
+      <p>We start from a format millions already play, then add what keeps players coming back: characters to collect, moments worth sharing, and seasons that give friends a reason to return.</p>
     </div>
-    <div class="games">
-      <article class="game" aria-labelledby="ludo-h">
-        <div class="plate">
-          <img src="img/ludo.jpg" alt="Ludo Icons key art: four bobblehead icon characters on a ludo board" loading="lazy" width="1400" height="781">
-        </div>
-        <div class="body">
-          <div class="meta"><span class="pill live">In development</span><span class="pill">Android · 2027</span></div>
-          <h3 id="ludo-h">Ludo Icons</h3>
-          <p>Classic Ludo, played with famous faces. Every token is a collectible 3D icon, and every capture becomes a short animated moment that players want to share.</p>
-          <ul class="points">
-            <li>Play with friends by player ID, party lobby or private room code</li>
-            <li>Collect icons across four rarities through chests and seasons</li>
-            <li>Signature capture moments for Legendary icons</li>
-          </ul>
-        </div>
-      </article>
-      <article class="game" aria-labelledby="cbg-h">
-        <div class="plate">
-          <img src="img/cbg.jpg" alt="CBG key art: an anime-style batsman playing a fiery special shot" loading="lazy" width="1400" height="781">
-        </div>
-        <div class="body">
-          <div class="meta"><span class="pill live">Early access</span><span class="pill">Open beta 2027</span><span class="pill">Unreal Engine 5</span></div>
-          <h3 id="cbg-h">CBG: Cricket Battleground</h3>
-          <p>A fast, head-to-head cricket game with an anime edge. Cricket is the foundation; avatar transformations, special shots and short competitive matches make it a game of its own.</p>
-          <ul class="points">
-            <li>Short player-versus-player matches against real opponents</li>
-            <li>Special shots and transformations in rarity tiers</li>
-            <li>Seasons with avatars, skins and emotes</li>
-          </ul>
-        </div>
-      </article>
+    <article class="game feature" aria-labelledby="ludo-h">
+      <div class="plate">
+        <img src="img/ludo.jpg" alt="Ludo Icons key art: four bobblehead icon characters on a ludo board" loading="lazy" width="1400" height="781">
+      </div>
+      <div class="body">
+        <div class="meta"><span class="pill live">In development</span><span class="pill">Android · 2027</span></div>
+        <h3 id="ludo-h">Ludo Icons</h3>
+        <p>Classic Ludo, played with famous faces. Every token is a collectible 3D icon, and every capture becomes a short animated moment that players want to share.</p>
+        <ul class="points">
+          <li>Classic, Teams, Quick and 1v1 modes, from a quick match to a full board</li>
+          <li>Play with friends by player ID, party lobby or private room code</li>
+          <li>Collect icons across four rarities through chests and seasons</li>
+          <li>Signature capture moments for Legendary icons</li>
+        </ul>
+      </div>
+    </article>
+    <div class="next">
+      <h3>More in the works</h3>
+      <p>We have further titles in development. We'll share them here when they are ready to play.</p>
     </div>
   </div>
 </section>
@@ -184,7 +196,7 @@ footer li a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="intro">
       <div><p class="label">The studio</p><h2 id="studio-h">From concept to live operations</h2></div>
-      <p>A team of about 30 across design, art, animation and engineering. Alongside our own titles, we develop and publish games for partners, and build games with public figures and brands who play and promote them.</p>
+      <p>A team of about 30 across design, art, animation and engineering, all under one roof in Hyderabad. Alongside our own titles, we develop and publish games for partners, and build games with public figures and brands who play and promote them.</p>
     </div>
     <div class="caps">
       <div><h3>Original games</h3><p>Competitive, social titles built around characters, collections and seasons.</p></div>
@@ -192,6 +204,43 @@ footer li a:hover{text-decoration:underline}
       <div><h3>Development services</h3><p>Game design, art, animation and engineering for partner studios.</p></div>
       <div><h3>Publishing</h3><p>Launch, live operations and community for the games we partner on.</p></div>
     </div>
+    <div class="team">
+      <div><h3>Design</h3><p>Game systems, economy, progression and the moment-to-moment feel of play.</p></div>
+      <div><h3>Art and animation</h3><p>Concept art, stylised 3D characters, rigging and the animated moments players share.</p></div>
+      <div><h3>Engineering</h3><p>Unity and Unreal clients, multiplayer servers, live tools and analytics.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="approach" aria-labelledby="approach-h">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="label">How we work</p><h2 id="approach-h">What every Redawn game is built on</h2></div>
+      <p>Four ideas guide every title we make, whether it is our own game or one we build with a partner.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Start familiar</h3><p>Rules people already know mean anyone can pick up the game and play with family and friends in seconds.</p></li>
+      <li><h3>Lead with character</h3><p>Characters are the reason to come back: collected, upgraded and shown off, not just decoration.</p></li>
+      <li><h3>Made to be shared</h3><p>Short matches, friend invites and moments worth clipping, so every game spreads by word of mouth.</p></li>
+      <li><h3>Live from day one</h3><p>Seasons, events and regular updates, planned before launch and shaped by what players tell us.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band careers" id="careers" aria-labelledby="careers-h">
+  <div class="wrap">
+    <div>
+      <p class="label">Careers</p>
+      <h2 id="careers-h">Make games people play with their friends</h2>
+      <p style="margin-top:16px">We are a small team where your work ships and players see it. If you care about characters, feel and fun, we'd like to hear from you.</p>
+      <p>Send your CV and portfolio to <a href="mailto:hello@redawngames.com?subject=Careers" style="color:#fff">hello@redawngames.com</a> with "Careers" in the subject line.</p>
+    </div>
+    <ul class="roles" aria-label="Disciplines we hire for">
+      <li>Game design<span>Systems, economy, levels</span></li>
+      <li>3D art and animation<span>Characters, rigging, VFX</span></li>
+      <li>Engineering<span>Unity, Unreal, backend</span></li>
+      <li>Live operations<span>Events, community, analytics</span></li>
+    </ul>
   </div>
 </section>
 
